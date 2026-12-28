@@ -279,15 +279,87 @@ Bandung (Coblong, Dago, Cidadap), Bandung Barat (Lembang), Cimahi, Sumedang (Jat
 
 ---
 
-## 7. Hal yang Belum Diimplementasikan (Backlog)
+## 8. Persyaratan UX & Aksesibilitas (Mobile-First, Ramah Pengguna Awam)
+
+> Target pengguna utama adalah petani, pengantar, dan pengepul yang terbiasa menggunakan WhatsApp tapi belum fasih dengan aplikasi transaksi digital. Semua antarmuka harus bisa dioperasikan dengan satu tangan di layar HP, tanpa panduan tertulis setelah diajarkan satu kali.
+
+### 8.1 Navigasi & Layout
+
+| ID | Persyaratan |
+|---|---|
+| UX-01 | Semua tombol aksi utama memiliki ukuran tap target minimal 48×48px. |
+| UX-02 | Halaman tidak memiliki scroll horizontal; seluruh konten muat dalam lebar layar HP (mobile-first). |
+| UX-03 | Navigasi utama menggunakan bottom navigation bar (maks 4 item) atau menu hamburger — tidak ada sidebar yang perlu di-swipe. |
+| UX-04 | Setiap halaman memiliki satu aksi utama yang jelas, diwakili oleh tombol besar berwarna di bawah layar. |
+
+### 8.2 Bahasa & Label
+
+| ID | Persyaratan |
+|---|---|
+| UX-05 | Seluruh teks antarmuka menggunakan Bahasa Indonesia informal yang mudah dipahami — bukan istilah teknis atau Bahasa Inggris. |
+| UX-06 | Label status pesanan menggunakan kalimat deskriptif, bukan kode sistem: `PENDING` → "Menunggu Konfirmasi Petani", `CONFIRMED` → "Diterima Petani", `REQUESTED_PICKUP` → "Siap Dijemput Kurir", `ASSIGNED` → "Kurir Sudah Ditugaskan", `ON_THE_WAY_PICKUP` → "Kurir Menuju Kebun", `LOADED` → "Barang Sudah Dimuat", `IN_TRANSIT` → "Dalam Perjalanan", `ARRIVED` → "Sudah Sampai, Menunggu Cek Barang", `COMPLETED` → "Selesai ✓", `CANCELLED` → "Dibatalkan", `DISPUTED` → "Ada Masalah, Menunggu Keputusan Admin", `REFUNDED` → "Dana Sudah Dikembalikan". |
+| UX-07 | Label status kondisi karung menggunakan kata yang familiar: `GOOD` → "Bagus", `DAMAGED` → "Rusak", `REJECTED` → "Ditolak". |
+| UX-08 | Semua angka rupiah ditampilkan dengan format `Rp 1.500.000` (titik sebagai pemisah ribuan, tanpa desimal). |
+| UX-09 | Semua angka berat ditampilkan dengan satuan eksplisit: `50 kg`, bukan `50`. |
+| UX-10 | Label "Escrow" diganti dengan **"Dana Dijamin"** atau **"Uang Aman"** di seluruh antarmuka pengguna non-admin. |
+
+### 8.3 Umpan Balik & Konfirmasi
+
+| ID | Persyaratan |
+|---|---|
+| UX-11 | Setiap aksi yang tidak bisa dibatalkan menampilkan dialog konfirmasi dengan ringkasan aksi sebelum dieksekusi (checkout, approve order, resolve dispute). |
+| UX-12 | Pesan sukses menjelaskan apa yang baru terjadi dalam satu kalimat aktif, bukan hanya "Berhasil": contoh "Pesananmu sudah dikirim! Dana Rp 750.000 aman di brankas sampai barang tiba dan dicek pembeli." |
+| UX-13 | Pesan error menggunakan bahasa yang tidak menyalahkan pengguna dan menyertakan langkah berikutnya: contoh "Saldo tidak cukup. Minta admin untuk isi saldo dulu ya." |
+| UX-14 | Halaman kosong (belum ada data) menampilkan ilustrasi dan instruksi langkah pertama yang harus dilakukan, bukan halaman kosong polos. |
+
+### 8.4 Status & Transparansi
+
+| ID | Persyaratan |
+|---|---|
+| UX-15 | Halaman utama setiap role menampilkan status aktif terpenting secara besar di bagian atas (petani: pesanan masuk; pengepul: pesanan aktif; pengantar: tugas aktif). |
+| UX-16 | Riwayat perjalanan shipment ditampilkan sebagai **timeline vertikal** dengan ikon, waktu, dan keterangan per langkah — bukan tabel. |
+| UX-17 | Saldo dompet ditampilkan besar dan jelas di halaman utama atau profil, dengan pemisahan "Saldo Tersedia" dan "Dana Dijamin (dalam proses)". |
+
+---
+
+## 9. Persyaratan Fitur Edukasi (Info Tani)
+
+> Fitur ini menghadirkan konten edukasi ringan yang dapat diakses petani, pengantar, dan pengepul langsung dari aplikasi. Fokus pada hak-hak petani, ilmu bisnis dasar, dan informasi kebijakan pertanian. Konten dikelola oleh admin dan dirancang agar bisa dibagikan ke WhatsApp.
+
+### 9.1 Konten & Pengelolaan
+
+| ID | Persyaratan |
+|---|---|
+| EDU-01 | Admin dapat membuat, mengedit, dan menghapus artikel Info Tani dari dashboard admin. |
+| EDU-02 | Setiap artikel memiliki: judul, isi (teks), kategori, dan status publikasi (draft / published). |
+| EDU-03 | Kategori awal mencakup: **Hak Petani**, **Ilmu Bisnis**, **Kebijakan & Regulasi**, **Tips Bertani**. |
+| EDU-04 | Artikel yang berstatus `published` tampil di halaman Info Tani untuk semua role non-admin. |
+| EDU-05 | Admin dapat mengatur urutan tampil artikel (featured/pinned). |
+
+### 9.2 Tampilan untuk Pengguna
+
+| ID | Persyaratan |
+|---|---|
+| EDU-06 | Halaman Info Tani dapat diakses dari menu utama semua role. |
+| EDU-07 | Artikel ditampilkan sebagai **kartu pendek** dengan judul, kategori berwarna, dan 2–3 baris pratinjau isi. |
+| EDU-08 | Halaman detail artikel menampilkan konten penuh dengan font besar dan mudah dibaca di HP. |
+| EDU-09 | Setiap artikel memiliki tombol **"Bagikan ke WhatsApp"** yang membuka WhatsApp dengan teks ringkasan artikel. |
+| EDU-10 | Pengguna dapat menelusuri artikel berdasarkan kategori. |
+
+---
+
+## 10. Hal yang Belum Diimplementasikan (Backlog)
 
 | Item | Keterangan |
 |---|---|
 | Registrasi user baru | Belum ada route/halaman daftar akun; saat ini hanya via seeder. |
 | Integrasi Midtrans | Model `Payment` sudah ada tapi belum ada kode integrasi gateway pembayaran eksternal. |
-| Notifikasi push | Model `Notification` tersedia tapi belum ada trigger pengiriman notifikasi ke user. |
+| Notifikasi in-app | Model `Notification` tersedia tapi belum ada trigger pengiriman notifikasi ke user saat event penting terjadi. |
 | Review & Rating | Model `Review` tersedia tapi belum ada alur pengisian setelah order selesai. |
 | API endpoint | Semua routing saat ini hanya web (session-based); belum ada REST API. |
 | GPS tracking realtime | Kolom koordinat tersedia di `Shipment` dan `ShipmentLog` tapi belum ada fitur peta interaktif. |
 | Multi-tier harga tambahan | Saat ini satu tier harga per stok (harga dasar); tambah tier masih manual via DB. |
 | Laporan & ekspor | Belum ada fitur laporan transaksi yang bisa diunduh. |
+| Info Tani (edukasi) | Fitur artikel edukasi (EDU-01 s.d. EDU-10) belum diimplementasikan — termasuk tabel `articles`, controller, dan view. |
+| Harga referensi komoditas | Belum ada integrasi data harga pasar (PIHPS/Kemendag) untuk tooltip referensi harga saat petani mengisi harga jual. |
+| Onboarding tooltip | Tooltip kontekstual pertama kali login per role belum diimplementasikan. |

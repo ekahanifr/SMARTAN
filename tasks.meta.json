@@ -1,0 +1,241 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "**A-1** Buat Blade layout utama `resources/views/layouts/app.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100942120
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100955965
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103369576
+      }
+    ],
+    "**A-2** Buat Blade component `resources/views/components/status-badge.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100942331
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100962935
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103374489
+      }
+    ],
+    "**A-3** Buat Blade component `resources/views/components/empty-state.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100942693
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100966615
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103374712
+      }
+    ],
+    "**A-4** Buat Blade component `resources/views/components/confirm-modal.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100942901
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100974078
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103375082
+      }
+    ],
+    "**A-5** Buat Blade component `resources/views/components/shipment-timeline.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100943075
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100977850
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103375329
+      }
+    ],
+    "**B-1** Perbarui `resources/views/auth/login.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100943241
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103406286
+      }
+    ],
+    "**B-2** Perbarui `resources/views/auth/pending-approval.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100943466
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103409855
+      }
+    ],
+    "**C-1** Perbarui `resources/views/petani/stocks/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100943714
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103418730
+      }
+    ],
+    "**C-2** Perbarui `resources/views/petani/orders/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100943870
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103425209
+      }
+    ],
+    "**D-1** Perbarui `resources/views/pengepul/catalog/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944033
+      },
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798103432892
+      }
+    ],
+    "**D-2** Perbarui `resources/views/pengepul/orders/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944188
+      }
+    ],
+    "**D-3** Periksa & perbarui view QC di `resources/views/pengepul/qc/`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944365
+      }
+    ],
+    "**E-1** Perbarui `resources/views/pengantar/shipments/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944520
+      }
+    ],
+    "**F-1** Perbarui `resources/views/admin/dashboard.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944669
+      }
+    ],
+    "**F-2** Cek & perbarui view di `resources/views/admin/verification/`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100944838
+      }
+    ],
+    "**F-3** Cek & perbarui view di `resources/views/admin/stock-approvals/`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100945000
+      }
+    ],
+    "**F-4** Cek & perbarui view di `resources/views/admin/disputes/`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100945213
+      }
+    ],
+    "**F-5** Cek & perbarui `resources/views/admin/monitoring/index.blade.php` dan `show.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100945449
+      }
+    ],
+    "**F-6** Cek & perbarui view di `resources/views/admin/accommodations/`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100945667
+      }
+    ],
+    "**G-1** Buat `resources/views/info-tani/index.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100945842
+      }
+    ],
+    "**G-2** Buat `resources/views/info-tani/show.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100946016
+      }
+    ],
+    "**G-3** Buat view admin kelola artikel: `resources/views/admin/articles/index.blade.php` + `form.blade.php`": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100946187
+      }
+    ],
+    "**G-4** Tambahkan link \"📚 Info Tani\" ke navbar di `dashboard.blade.php` untuk semua role": [
+      {
+        "executionId": "f9e62551-5786-43fb-ac7e-59d5b2ee0568",
+        "chatSessionId": "sess_523851b9-e2b4-4d26-9413-0b96036b4b4d",
+        "timestamp": 1798100946364
+      }
+    ]
+  }
+}

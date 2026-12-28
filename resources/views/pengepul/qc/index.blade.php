@@ -1,4 +1,4 @@
-@extends('dashboard')
+@extends('layouts.app')
 @section('content')
 <div class="space-y-6">
     <div class="bg-white p-6 rounded-2xl shadow-sm border">
